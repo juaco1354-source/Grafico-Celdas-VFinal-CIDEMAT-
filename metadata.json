@@ -1,0 +1,5 @@
+{
+  "name": "Solar Cell Analyzer",
+  "description": "Scientific suite for JV characterization and PV metrics analysis of solar cells.",
+  "requestFramePermissions": []
+}
